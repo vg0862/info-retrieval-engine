@@ -1,7 +1,6 @@
 # CSCE 5200 Project phase 2
 # README
-##Vyshnavi Gogineni 11796685
-
+##VyshnaviG
 ## ABSTRACT
 This program implements a Text Parser, Index builder, index writer, interactive term lookup and a query processor for the FT911 document collection.
 It processes TREC-format FT911 document collections to give the following:
